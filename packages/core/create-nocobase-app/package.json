@@ -9,7 +9,7 @@
     "chalk": "^4.1.1",
     "commander": "^9.2.0",
     "fs-extra": "^11.3.0",
-    "tar": "^7.5.15"
+    "tar": "^8.0.2"
   },
   "bin": {
     "create-nocobase-app": "./bin/index.js"
